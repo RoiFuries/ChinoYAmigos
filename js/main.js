@@ -33,6 +33,9 @@ function initOffscreenPause() {
   secciones.forEach((s) => io.observe(s));
 }
 
+/* Diagnóstico: abrir la página con ?debug muestra un panel con anchos y elementos que se salen */
+if (new URLSearchParams(location.search).has('debug')) import('./debug.js');
+
 initContact();
 initServicios();
 initCafe();

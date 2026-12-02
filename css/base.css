@@ -6,6 +6,12 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
+  /* La página nunca se desplaza de lado. 'hidden' como respaldo (Safari antiguo) y 'clip'
+     donde existe, para no romper el nav sticky. touch-action impide el paneo lateral táctil. */
+  overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  touch-action: pan-y pinch-zoom;
 }
 
 body {

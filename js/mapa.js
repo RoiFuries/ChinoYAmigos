@@ -28,7 +28,7 @@ export function initMapa() {
   const box = document.getElementById('stop');
 
   /* Pines, halos y etiquetas (en este orden: halos y pines primero, etiquetas encima) */
-  const halos = [], pins = [], labels = [];
+  const halos = [], pins = [], labels = [], hits = [];
   STOPS.forEach((s, i) => {
     const halo = svgEl('circle', { class: 'map__halo', cx: s.x, cy: s.y, r: 10 });
     const pin = svgEl('circle', { class: 'map__pin', cx: s.x, cy: s.y, r: 9, tabindex: 0, role: 'button' });
@@ -36,14 +36,22 @@ export function initMapa() {
     pin.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(i); reiniciar(); }
     });
-    pinsG.append(halo, pin);
-    halos.push(halo); pins.push(pin);
+    const hit = svgEl('circle', { class: 'map__hit', cx: s.x, cy: s.y, r: 12, 'aria-hidden': 'true' });
+    hit.addEventListener('click', () => { go(i); reiniciar(); });
+    pinsG.append(halo, pin, hit);
+    halos.push(halo); pins.push(pin); hits.push(hit);
   });
   STOPS.forEach((s) => {
     const t = svgEl('text', { class: 'map__lbl', x: s.lbl[0], y: s.lbl[1], 'text-anchor': s.lbl[2] });
     pinsG.append(t);
     labels.push(t);
   });
+
+  /* Zona táctil de los pines: en móvil el pin dibujado mide ~3 px en pantalla */
+  const movil = matchMedia('(max-width: 860px)');
+  const ajustarHits = () => hits.forEach((h) => h.setAttribute('r', movil.matches ? 28 : 12));
+  ajustarHits();
+  movil.addEventListener?.('change', ajustarHits);
 
   /* Ruta: curvas cuadráticas con el control desplazado 18% de la distancia */
   const segs = [];
