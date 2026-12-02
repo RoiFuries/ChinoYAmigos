@@ -9,6 +9,7 @@ import { initEspecialidades } from './especialidades.js';
 import { initContador } from './contador.js';
 import { initGuion } from './guion.js';
 import { initGaleria } from './galeria.js';
+import { initCotiza } from './cotiza.js';
 
 /* Rellena links y textos de contacto desde data.js */
 function initContact() {
@@ -40,5 +41,6 @@ initEspecialidades();
 initContador();
 initGuion();
 initGaleria();
+initCotiza();
 initOffscreenPause();
 initI18n();

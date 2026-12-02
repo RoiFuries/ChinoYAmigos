@@ -65,10 +65,16 @@ Chino_y_amigos_Web/
 │   ├── data.js           ← datos de ejemplo centralizados (contacto, mapa, vasos…)
 │   ├── servicios.js      ← carril de servicios
 │   ├── cafe.js           ← vasos de café
-│   └── mapa.js           ← mapa, food truck y avión
+│   ├── mapa.js           ← mapa, food truck y avión
+│   ├── especialidades.js ← carrusel de platillos
+│   ├── contador.js       ← cifra que cuenta
+│   ├── guion.js          ← hoja de guion que se escribe sola
+│   ├── galeria.js        ← visor de cámara y tira de película
+│   └── cotiza.js         ← validación y WhatsApp
 └── img/
     ├── platos/           ← fotos cenitales recortadas (webp)
-    └── galeria/          ← fotos de rodajes (pendientes)
+    ├── galeria/          ← fotos de rodajes (pendientes)
+    └── og.jpg            ← imagen para compartir (1200×630)
 ```
 
 Las carpetas `BRIEF.md` y `referencia/` (el prototipo aprobado) viven fuera de este repositorio y no se publican.
@@ -111,9 +117,9 @@ El idioma se guarda en `localStorage` (`cya-lang`) y también cambian el `<title
 | 1 | Estructura, tokens, base, nav, portada y pie | ✅ |
 | 2 | Servicios, Café y Nosotros | ✅ |
 | 3 | Mapa con food truck y avión | ✅ |
-| 4 | Especialidades (carrusel) y Así trabajamos | ⏳ |
-| 5 | Lo que sobra (contador), Especiales (guion) y Galería (visor) | ⏳ |
-| 6 | Cotiza (validación y WhatsApp), SEO, accesibilidad y revisión final | ⏳ |
+| 4 | Especialidades (carrusel) y Así trabajamos | ✅ |
+| 5 | Lo que sobra (contador), Especiales (guion) y Galería (visor) | ✅ |
+| 6 | Cotiza (validación y WhatsApp), SEO, accesibilidad y revisión final | ✅ (falta Lighthouse en móvil) |
 
 ## 📝 Datos de ejemplo
 

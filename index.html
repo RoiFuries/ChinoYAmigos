@@ -10,11 +10,28 @@
 <meta property="og:description" content="Catering para cine, series, televisión y publicidad en todo México.">
 <meta property="og:image" content="img/og.jpg">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Courier+Prime:wght@400;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<!-- Datos estructurados. PENDIENTE: añadir "telephone", "email" y "url" cuando sean reales. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FoodEstablishment",
+  "name": "Chino y Amigos",
+  "description": "Catering para cine, series, televisión y publicidad en todo México.",
+  "areaServed": "MX",
+  "image": "img/og.jpg",
+  "sameAs": ["https://www.instagram.com/chino_y_amigos_21/"]
+}
+</script>
 
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/base.css">
@@ -264,7 +281,37 @@
     <p class="note"><span class="es">Fotos pendientes: aquí van las fotos reales del Chino en set.</span><span class="en">Photos pending: real set photos go here.</span></p>
   </section>
 
-  <!-- Etapa 6: cotiza -->
+  <!-- 10 · COTIZA -->
+  <section class="panel cotiza" id="cotiza">
+    <div>
+      <h2><span class="es">Cotiza tu rodaje</span><span class="en">Quote your shoot</span></h2>
+      <p class="cotiza__txt"><span class="es">Cuéntanos de tu proyecto y te contestamos por WhatsApp.</span><span class="en">Tell us about your project and we’ll get back to you on WhatsApp.</span></p>
+      <!-- PENDIENTE (confirmar con el Chino, con horario): promesa de tiempo. Descomentar cuando se confirme.
+      <p class="cotiza__promesa"><span class="es">Te respondemos en menos de 40 minutos.</span><span class="en">We’ll get back to you in under 40 minutes.</span></p>
+      -->
+      <div class="cotiza__contact">
+        <span class="cotiza__k">WhatsApp</span>
+        <a href="https://wa.me/5215500000000" data-contact="whatsapp" target="_blank" rel="noopener"><span data-contact="whatsapp-text">+52 55 0000 0000</span></a>
+        <span class="cotiza__k"><span class="es">Correo</span><span class="en">Email</span></span>
+        <a href="mailto:hola@chinoyamigos.mx" data-contact="email"><span data-contact="email-text">hola@chinoyamigos.mx</span></a>
+        <p class="note"><span class="es">Teléfono y correo de ejemplo.</span><span class="en">Sample phone and email.</span></p>
+      </div>
+    </div>
+    <form id="cotiza-form" novalidate>
+      <div class="full"><label for="nom"><span class="es">Tu nombre</span><span class="en">Your name</span></label><input id="nom" name="nom" autocomplete="name" required></div>
+      <div><label for="tel"><span class="es">Teléfono</span><span class="en">Phone</span></label><input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div><label for="mail"><span class="es">Correo</span><span class="en">Email</span></label><input id="mail" name="mail" type="email" autocomplete="email" inputmode="email" required></div>
+      <div class="full"><label for="proy"><span class="es">Nombre del proyecto</span><span class="en">Project name</span></label><input id="proy" name="proy" autocomplete="off"></div>
+      <div><label for="prod"><span class="es">Casa productora</span><span class="en">Production company</span></label><input id="prod" name="prod" autocomplete="organization"></div>
+      <div><label for="dias"><span class="es">Días de rodaje</span><span class="en">Shoot days</span></label><input id="dias" name="dias" type="number" min="1" inputmode="numeric"></div>
+      <div class="full"><label for="msg"><span class="es">Escríbenos</span><span class="en">Tell us about it</span></label><textarea id="msg" name="msg" rows="4" required></textarea></div>
+      <div class="full cotiza__send">
+        <span class="cotiza__err" id="cotiza-err" role="alert"></span>
+        <a id="cotiza-wa" class="btn btn--contorno" target="_blank" rel="noopener" hidden><span class="es">Abrir WhatsApp</span><span class="en">Open WhatsApp</span></a>
+        <button class="btn" type="submit"><span class="es">Enviar por WhatsApp</span><span class="en">Send via WhatsApp</span></button>
+      </div>
+    </form>
+  </section>
 
 </main>
 

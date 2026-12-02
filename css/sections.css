@@ -802,3 +802,72 @@
   .visor { aspect-ratio: 4 / 3; }
   .visor__lbl { flex-direction: column; align-items: flex-start; }
 }
+
+/* ---------- 10 · Cotiza ---------- */
+.cotiza {
+  background: var(--arena);
+  padding: clamp(36px, 6vw, 84px) var(--panel);
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(28px, 5vw, 80px);
+}
+.cotiza h2 { font-size: clamp(54px, 7.6vw, 112px); }
+.cotiza__txt { margin: 16px 0 0; max-width: 36ch; }
+.cotiza__promesa { margin: 14px 0 0; font-weight: 700; max-width: 36ch; }
+.cotiza__contact { margin-top: 20px; font-size: 16px; display: grid; gap: 2px; }
+.cotiza__k {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin-top: 12px;
+  color: var(--cafe-suave);   /* chile-oscuro sobre arena a 12 px da 3.6:1 (no pasa AA) */
+}
+.cotiza__contact a { text-decoration: none; font-weight: 600; }
+.cotiza__contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+#cotiza-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 26px;
+  align-content: start;
+}
+#cotiza-form .full { grid-column: 1 / -1; }
+#cotiza-form label {
+  display: block;
+  font-family: var(--display);
+  font-size: 20px;
+  line-height: 1.1;
+}
+#cotiza-form input,
+#cotiza-form textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 0;
+  font: 16px var(--sans);
+  background: transparent;
+  color: var(--cacao);
+  border: 0;
+  border-bottom: 1.5px solid var(--cacao);
+  border-radius: 0;
+}
+#cotiza-form textarea { min-height: 70px; resize: vertical; }
+#cotiza-form input:focus-visible,
+#cotiza-form textarea:focus-visible {
+  outline: none;
+  border-bottom: 3px solid var(--chile);
+}
+#cotiza-form [aria-invalid=true] { border-bottom-width: 3px; }
+.cotiza__send {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+/* Corrección 13.1: error en cacao, negritas, 14 px (el chile oscuro no llega al contraste) */
+.cotiza__err { color: var(--cacao); font-size: 14px; font-weight: 700; margin-right: auto; }
+.cotiza__send [hidden] { display: none; }
+@media (max-width: 820px) { .cotiza { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { #cotiza-form { grid-template-columns: 1fr; } }
