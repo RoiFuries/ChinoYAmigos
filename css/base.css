@@ -38,11 +38,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 
 /* Sobre fondos oscuros el foco cacao no se ve: usa masa */
-.on-dark :focus-visible,
-nav :focus-visible,
-footer :focus-visible {
-  outline-color: var(--masa);
-}
+.on-dark :focus-visible { outline-color: var(--masa); }
 
 /* Bilingüe: cada texto lleva .es y .en */
 html[lang=en] .es,
