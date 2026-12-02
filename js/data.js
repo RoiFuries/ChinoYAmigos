@@ -61,3 +61,32 @@ export const STOPS = [
   { es: 'Quintana Roo',        en: 'Quintana Roo', x: 930, y: 445, lbl: [940, 477, 'end'],
     noteEs: 'Caribe · playa y humedad',                 noteEn: 'Caribbean · beach and humidity' },
 ];
+
+/* EJEMPLO: platillos del carrusel (falta: sus 6 más pedidos y fotos reales).
+   bg/ink: fondo y tinta de cada platillo. */
+export const DISHES = [
+  { img: 'f', bg: '#c9452e', ink: '#f6e9d6',
+    es: ['Mole poblano', 'Con arroz rojo, frijoles y tortillas hechas a mano.'],
+    en: ['Mole poblano', 'With red rice, beans and handmade tortillas.'],
+    chipsEs: ['Pollo', 'Puebla'], chipsEn: ['Chicken', 'Puebla'] },
+  { img: 'e', bg: '#edb23b', ink: '#2b160e',
+    es: ['Cochinita pibil', 'Cerdo en achiote con cebolla morada y frijol negro.'],
+    en: ['Cochinita pibil', 'Achiote pork with pickled onion and black beans.'],
+    chipsEs: ['Cerdo', 'Yucatán'], chipsEn: ['Pork', 'Yucatán'] },
+  { img: 'd', bg: '#8daa5b', ink: '#1f2a12',
+    es: ['Carnitas', 'Con frijoles charros, guacamole y salsa verde.'],
+    en: ['Carnitas', 'With charro beans, guacamole and green salsa.'],
+    chipsEs: ['Cerdo', 'Michoacán'], chipsEn: ['Pork', 'Michoacán'] },
+  { img: 'a', bg: '#e9a89c', ink: '#3a1410',
+    es: ['Tacos dorados', 'Crujientes, con ensalada de col y salsa.'],
+    en: ['Crispy tacos', 'Crunchy, with cabbage slaw and salsa.'],
+    chipsEs: ['Res', 'Al momento'], chipsEn: ['Beef', 'Made to order'] },
+  { img: 'c', bg: '#2f4b33', ink: '#f3e7c9',
+    es: ['Crema de calabaza', 'Con pepitas tostadas y queso fresco.'],
+    en: ['Squash soup', 'With toasted pepitas and queso fresco.'],
+    chipsEs: ['Vegetariano', 'Ligero'], chipsEn: ['Vegetarian', 'Light'] },
+  { img: 'g', bg: '#e9dcc3', ink: '#2b160e',
+    es: ['Ensalada de pollo asado', 'Con elote, huevo, jitomate y aguacate.'],
+    en: ['Grilled chicken salad', 'With corn, egg, tomato and avocado.'],
+    chipsEs: ['Pollo', 'Ligero'], chipsEn: ['Chicken', 'Light'] },
+];

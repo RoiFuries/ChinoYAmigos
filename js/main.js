@@ -5,6 +5,7 @@ import { initI18n } from './i18n.js';
 import { initServicios } from './servicios.js';
 import { initCafe } from './cafe.js';
 import { initMapa } from './mapa.js';
+import { initEspecialidades } from './especialidades.js';
 
 /* Rellena links y textos de contacto desde data.js */
 function initContact() {
@@ -32,5 +33,6 @@ initContact();
 initServicios();
 initCafe();
 initMapa();
+initEspecialidades();
 initOffscreenPause();
 initI18n();
