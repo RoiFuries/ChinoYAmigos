@@ -1,0 +1,73 @@
+/* ==========================================================
+   TOKENS · Chino y Amigos
+   Todo valor de diseño vive aquí y se usa por nombre.
+   ========================================================== */
+:root {
+  /* Color */
+  --chile: #e2531f;
+  --chile-oscuro: #c8431a;
+  --cacao: #22130c;
+  --masa: #f6ecdc;
+  --arena: #f1d9b2;
+  --cafe-suave: #6b5444;
+  --verde-dona: #5f8a3c;
+  --nopal: #2f4b33;
+  --maiz: #edb23b;
+  --tomatillo: #8daa5b;
+  --jamaica: #e9a89c;
+  --cielo-alto: #9db8d6;
+  --cielo-bajo: #e8a588;
+  --ambar: #e8a33a;
+  --card: #fffaf1;
+
+  /* Apoyo (dentro de secciones concretas) */
+  --trigo: #f3e7c9;          /* texto claro en nopal */
+  --hueso: #f3efe2;          /* texto claro en verde */
+  --nopal-texto: #cfd6c3;    /* texto secundario en nopal */
+  --cacao-texto: #d9c8b4;    /* texto secundario en cacao */
+  --cacao-tenue: #b9a48e;    /* texto terciario en cacao */
+  --cacao-linea: #4a3426;    /* líneas en cacao */
+  --nopal-linea: #6f8a68;    /* líneas en nopal */
+  --tierra: #3d5c42;         /* tierra del mapa */
+  --tierra-borde: #7d9874;
+  --vaso: #fbf6ec;
+  --tapa: #efe6d8;
+  --monitor: #151110;
+  --tira: #0e0b0a;
+  --riel: #e4d6c0;           /* fondo de la barra de progreso */
+
+  --cielo: linear-gradient(180deg, #9db8d6 0%, #c6d3df 42%, #efcdb5 78%, #e8a588 100%);
+
+  /* Tipografía */
+  --display: "Anton", Impact, "Arial Narrow", sans-serif;
+  --sans: "Archivo", system-ui, sans-serif;
+  --plumon: "Permanent Marker", cursive;
+  --guion: "Courier Prime", "Courier New", monospace;
+  --mono: ui-monospace, Menlo, monospace;
+
+  /* Espaciado */
+  --space-2: 8px;
+  --space-4: 18px;
+  --space-8: 36px;
+  --marco: clamp(10px, 1.4vw, 20px);
+  --panel: clamp(20px, 5vw, 72px);
+  --seccion: clamp(56px, 8vw, 120px);
+
+  /* Esquinas */
+  --radius-s: 6px;
+  --radius-card: 18px;
+  --radius-panel: 22px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --sombra-flotante: 0 40px 40px rgba(70, 30, 10, .3);
+  --sombra-flotante-nosotros: 0 50px 40px rgba(70, 30, 10, .3);
+  --sombra-carrusel: 0 26px 30px rgba(30, 10, 0, .3);
+  --sombra-plato: 0 20px 18px rgba(70, 30, 10, .22);
+  --sombra-hoja: 0 30px 60px rgba(0, 0, 0, .35);
+  --sombra-tapa: inset 0 -4px 0 rgba(0, 0, 0, .08);
+  --sombra-texto-cielo: 0 2px 30px rgba(120, 60, 30, .18);
+
+  /* Movimiento */
+  --ease-carrusel: cubic-bezier(.65, 0, .2, 1);
+}

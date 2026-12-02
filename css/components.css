@@ -1,0 +1,99 @@
+/* ==========================================================
+   COMPONENTES · reutilizables entre secciones
+   ========================================================== */
+
+/* Panel: cada sección dentro del marco */
+.panel {
+  border-radius: var(--radius-panel);
+  margin-top: var(--marco);
+  position: relative;
+}
+.frame { padding: 0 var(--marco); }
+
+/* Botón: píldora. Principal por defecto (chile + texto cacao) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: var(--radius-pill);
+  background: var(--chile);
+  color: var(--cacao);
+  font: 600 15px var(--sans);
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  transition: transform .2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn--claro { background: var(--arena); color: var(--cacao); }
+.btn--oscuro { background: var(--cacao); color: var(--masa); }
+.btn--contorno {
+  background: transparent;
+  color: var(--cacao);
+  border: 1.5px solid var(--cacao);
+}
+
+/* Botón flecha: siempre en pareja, con aria-label */
+.arrow {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+.arrow svg {
+  width: 18px; height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+}
+
+/* Etiqueta (chip) */
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chips > span {
+  font-size: 12px;
+  font-weight: 600;
+  border: 1.5px solid currentColor;
+  border-radius: var(--radius-pill);
+  padding: 3px 11px;
+}
+
+/* Kicker */
+.kicker {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+
+/* Nota de ejemplo: se borra cuando entre el dato real */
+.note {
+  font-size: 13px;
+  opacity: .7;
+  margin-top: 16px;
+}
+
+/* Cielo de atardecer (portada y Nosotros) */
+.sky {
+  background: var(--cielo);
+  border-radius: var(--radius-panel);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Plato flotante decorativo */
+.float-plate {
+  position: absolute;
+  pointer-events: none;
+  animation: bob 7s ease-in-out infinite;
+}
+@keyframes bob {
+  50% { transform: translateY(-16px) rotate(3deg); }
+}

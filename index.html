@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chino y Amigos · Catering para cine, series, televisión y publicidad</title>
+<meta name="description" content="Catering para cine, series, televisión y publicidad en todo México. Café listo antes del llamado, food trucks propios y cocina en locación.">
+<meta name="theme-color" content="#e2531f">
+<meta property="og:title" content="Chino y Amigos">
+<meta property="og:description" content="Catering para cine, series, televisión y publicidad en todo México.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Courier+Prime:wght@400;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+
+<a class="skip" href="#main"><span class="es">Saltar al contenido</span><span class="en">Skip to content</span></a>
+
+<!-- NAV -->
+<nav class="nav" aria-label="Principal">
+  <a class="nav__brand" href="#inicio">Chino y Amigos</a>
+  <div class="nav__links">
+    <a href="#servicios"><span class="es">Servicios</span><span class="en">Services</span></a>
+    <a href="#cafe"><span class="es">Café</span><span class="en">Coffee</span></a>
+    <a href="#nosotros"><span class="es">Nosotros</span><span class="en">About</span></a>
+    <a href="#equipo"><span class="es">Food trucks</span><span class="en">Food trucks</span></a>
+    <a href="#menu"><span class="es">Especialidades</span><span class="en">Specialties</span></a>
+    <a href="#cotiza"><span class="es">Cotizar</span><span class="en">Get a quote</span></a>
+  </div>
+  <a class="btn btn--claro nav__cta" href="#cotiza"><span class="es">Cotizar</span><span class="en">Quote</span></a>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-set="es" aria-pressed="true">ES</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+</nav>
+
+<main class="frame" id="main">
+
+  <!-- 1 · PORTADA -->
+  <header class="sky hero" id="inicio" data-anim>
+    <div class="hero__plates" aria-hidden="true">
+      <img class="float-plate hero__p1" src="img/platos/f.webp" alt="" width="1000" height="881" fetchpriority="high">
+      <img class="float-plate hero__p2" src="img/platos/c.webp" alt="" width="1000" height="1000" fetchpriority="high">
+      <img class="float-plate hero__p3" src="img/platos/d.webp" alt="" width="1000" height="845" fetchpriority="high">
+    </div>
+    <div class="hero__copy">
+      <h1><span class="es">Catering para cine, series, televisión y publicidad</span><span class="en">Catering for film, series, TV and commercials</span></h1>
+      <p><span class="es">Más de 10 años dando de comer a crews en locaciones de todo México. Llegamos antes del llamado y nos vamos después del último corte.</span><span class="en">Over 10 years feeding crews on location all across Mexico. We arrive before call time and leave after the last wrap.</span></p>
+      <a class="btn btn--claro" href="#cotiza"><span class="es">Cotiza tu producción</span><span class="en">Quote your production</span></a>
+    </div>
+  </header>
+
+  <!-- 2 · SERVICIOS -->
+  <section class="panel servicios" id="servicios">
+    <div class="servicios__head">
+      <h2><span class="es">Todo el día de rodaje</span><span class="en">The whole shoot day</span></h2>
+      <div class="servicios__ctrls">
+        <button type="button" class="arrow" id="rail-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="arrow" id="rail-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" role="region" aria-label="Servicios">
+      <article class="svc"><div class="svc__pic"><img src="img/platos/g.webp" alt="" width="953" height="1000" loading="lazy"></div><h3><span class="es">Desayuno en set</span><span class="en">Breakfast on set</span></h3><p><span class="es">Listo antes del llamado: café, chilaquiles, huevos, fruta y pan.</span><span class="en">Ready before call time: coffee, chilaquiles, eggs, fruit and bread.</span></p></article>
+      <article class="svc"><div class="svc__pic"><img src="img/platos/e.webp" alt="" width="1000" height="851" loading="lazy"></div><h3><span class="es">Comida en locación</span><span class="en">Lunch on location</span></h3><p><span class="es">Comida caliente hecha ahí mismo, con carpa, mesas y sillas para todo el crew.</span><span class="en">Hot food cooked on site, with tents, tables and chairs for the whole crew.</span></p></article>
+      <article class="svc"><div class="svc__pic"><img src="img/platos/a.webp" alt="" width="1000" height="1000" loading="lazy"></div><h3>Craft service</h3><p><span class="es">Mesa de café, botanas, fruta y bebidas surtida todo el día.</span><span class="en">Coffee, snacks, fruit and drinks stocked all day.</span></p></article>
+      <article class="svc"><div class="svc__pic"><img src="img/platos/c.webp" alt="" width="1000" height="1000" loading="lazy"></div><h3><span class="es">Rodajes nocturnos</span><span class="en">Night shoots</span></h3><p><span class="es">Si el rodaje se alarga, seguimos ahí: cena y segundas comidas.</span><span class="en">If the shoot runs long, we stay: dinner and second meals.</span></p></article>
+      <article class="svc"><div class="svc__pic"><img src="img/platos/d.webp" alt="" width="1000" height="845" loading="lazy"></div><h3><span class="es">Dietas especiales</span><span class="en">Special diets</span></h3><p><span class="es">Opciones vegetarianas, veganas y sin gluten, con cuidado de alergias.</span><span class="en">Vegetarian, vegan and gluten-free options, with allergy care.</span></p></article>
+      <article class="svc"><div class="svc__pic"><img src="img/platos/f.webp" alt="" width="1000" height="881" loading="lazy"></div><h3><span class="es">Todo México</span><span class="en">All of Mexico</span></h3><p><span class="es">Viajamos con cocina, equipo y personal propio a cualquier locación.</span><span class="en">We travel with our own kitchen, gear and staff to any location.</span></p></article>
+    </div>
+    <div class="rail-bar" aria-hidden="true"><i id="rail-bar-i"></i></div>
+  </section>
+
+  <!-- 3 · CAFÉ PRIMERO -->
+  <section class="panel cafe on-dark" id="cafe" data-anim>
+    <div class="cafe__primero">
+      <div>
+        <p class="kicker cafe__kicker"><span class="es">Lo primero en el set</span><span class="en">First thing on set</span></p>
+        <p class="cafe__frase"><span class="es">Antes de abrir la locación, <span class="o">un café calientito ya los está esperando.</span></span><span class="en">Before the location opens, <span class="o">hot coffee is already waiting.</span></span></p>
+      </div>
+      <svg class="taza" viewBox="0 0 300 340" role="img" aria-label="Taza de café humeante">
+        <g class="taza__vapor" fill="none" stroke="#f6ecdc" stroke-width="10" stroke-linecap="round">
+          <path d="M110 120 C 90 95, 130 80, 110 50"/>
+          <path d="M150 120 C 130 95, 170 80, 150 45"/>
+          <path d="M190 120 C 170 95, 210 80, 190 50"/>
+        </g>
+        <path d="M60 150 H240 L222 300 Q219 322 196 322 H104 Q81 322 78 300 Z" fill="#f1d9b2"/>
+        <path d="M240 180 Q290 180 288 222 Q286 262 232 262" fill="none" stroke="#f1d9b2" stroke-width="16" stroke-linecap="round"/>
+        <rect x="60" y="150" width="180" height="14" rx="7" fill="#e2531f"/>
+        <text x="150" y="250" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="34" fill="#22130c">CREW</text>
+      </svg>
+      <div class="pasos">
+        <div><b><span class="es">Primero</span><span class="en">First</span></b><span class="pasos__t"><span class="es">Llega Chino y Amigos</span><span class="en">Chino y Amigos arrives</span></span></div>
+        <div><b><span class="es">Luego</span><span class="en">Then</span></b><span class="pasos__t"><span class="es">Se monta la barra de café</span><span class="en">The coffee bar goes up</span></span></div>
+        <div><b><span class="es">Al llamado</span><span class="en">At call time</span></b><span class="pasos__t"><span class="es">Tu crew llega y su café ya está listo</span><span class="en">Your crew arrives to coffee that’s ready</span></span></div>
+      </div>
+    </div>
+    <div class="cafe__top">
+      <h2><span class="es">Cada quien <span class="o">su café</span></span><span class="en">Everyone's <span class="o">own coffee</span></span></h2>
+      <div>
+        <p class="cafe__lead"><span class="es">Es lo que más nos piden de vuelta. Café, matcha, chai y tés: desde el primer día aprendemos qué toma cada área, y a partir de ahí ya no tienen que pedirlo.</span><span class="en">It’s what crews ask us back for. Coffee, matcha, chai and teas: from day one we learn what each department drinks, and after that nobody has to ask.</span></p>
+        <a class="btn btn--claro" href="#cotiza"><span class="es">Agrégalo a tu cotización</span><span class="en">Add it to your quote</span></a>
+      </div>
+    </div>
+    <ul class="cups" id="cups" aria-label="Vasos de café por departamento"></ul>
+    <div class="pan"><strong><span class="es">Y para acompañar:</span><span class="en">And on the side:</span></strong><span class="pan__it"><span class="es">conchas, cuernos, orejas, bísquets y pan de elote, todo el día en la mesa de craft.</span><span class="en">conchas, cuernos, orejas, biscuits and corn bread, all day at the craft table.</span></span></div>
+    <p class="note"><span class="es">Bebidas y panes de ejemplo: falta confirmarlos con el Chino.</span><span class="en">Sample drinks and breads, to be confirmed.</span></p>
+  </section>
+
+  <!-- 4 · NOSOTROS -->
+  <section class="panel sky nosotros" id="nosotros" data-anim>
+    <div>
+      <h2><span class="es">Nuestro trabajo nos distingue</span><span class="en">Our work sets us apart</span></h2>
+      <p class="nosotros__txt"><span class="es">Jesús, “el Chino”, lleva más de diez años en sets de cine, series, televisión y publicidad. Conoce los llamados de madrugada, las locaciones sin luz y los rodajes que se alargan. Trabajamos como trabaja tu equipo: a tiempo, en orden y sin que nadie tenga que estar detrás de nosotros.</span><span class="en">Jesús, “el Chino”, has spent over ten years on film, series, TV and commercial sets. He knows pre-dawn calls, locations with no power and shoots that run long. We work the way your crew works: on time, organized, no chasing needed.</span></p>
+      <a class="btn btn--claro" href="#cotiza"><span class="es">Trabaja con nosotros</span><span class="en">Work with us</span></a>
+    </div>
+    <div class="nosotros__solo" aria-hidden="true"><img class="float-plate" src="img/platos/e.webp" alt="" width="1000" height="851" loading="lazy"></div>
+  </section>
+
+  <!-- 5 · COBERTURA / MAPA -->
+  <section class="panel ruta on-dark" id="equipo" data-anim>
+    <div>
+      <h2><span class="es">Cocina propia, <span class="o">donde filmes</span></span><span class="en">Our own kitchen, <span class="o">wherever you shoot</span></span></h2>
+      <p class="ruta__lead"><span class="es">Un foro en Churubusco, una playa en Acapulco o una sierra sin señal: donde se pueda filmar, se puede comer bien. Llegamos en food truck o montamos cocina y comedor completos, lo que mejor le funcione a tu rodaje. Con luz y agua propias y un equipo que conoce el set, listos en el basecamp.</span><span class="en">A stage at Churubusco, a beach in Acapulco or a mountain with no signal: if you can shoot there, you can eat well there. We roll in with food trucks or set up a full kitchen and dining area, whatever works best for your shoot. With our own power and water and a crew that knows how a set works, ready at base camp.</span></p>
+      <div class="stop" id="stop" aria-live="polite">
+        <span class="stop__k"><span class="es">YA RODAMOS EN</span><span class="en">WE’VE SHOT IN</span></span>
+        <span class="stop__pl" id="stop-name"></span>
+        <p class="stop__nt" id="stop-note"></p>
+      </div>
+      <div class="ruta__nav">
+        <button type="button" class="arrow" id="stop-prev" aria-label="Locación anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" class="arrow" id="stop-next" aria-label="Siguiente locación"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        <span id="stop-count"></span>
+      </div>
+      <p class="note"><span class="es">Locaciones de ejemplo: falta confirmarlas con el Chino.</span><span class="en">Sample locations, to be confirmed.</span></p>
+    </div>
+    <div class="map">
+      <svg viewBox="-10 -10 1020 660" role="img" aria-label="Mapa de México con las locaciones donde ha trabajado Chino y Amigos">
+        <path class="map__land" d="M43 10L52 9L61 8L70 8L79 7L88 6L97 5L106 4L114 4L118 3L116 9L115 11L129 16L144 22L159 27L174 33L189 38L203 44L218 49L233 54L244 54L255 54L266 54L277 54L288 54L299 54L310 54L321 54L321 50L322 46L322 42L322 38L328 38L335 38L342 38L349 38L356 38L363 38L370 38L376 38L380 41L383 46L386 50L390 52L396 57L406 67L413 73L419 76L423 79L424 81L427 86L432 98L432 103L434 108L437 114L441 118L443 119L446 121L450 125L453 127L458 128L464 131L471 136L476 138L479 138L482 137L484 134L486 132L488 131L489 129L488 127L490 123L493 115L496 111L501 111L504 110L505 107L511 109L516 110L523 110L528 110L530 109L531 111L535 112L537 116L546 122L549 127L554 132L558 136L558 139L561 145L566 152L568 156L568 159L569 162L571 165L575 168L578 172L582 179L586 184L591 187L594 190L594 193L593 197L594 199L595 201L596 203L595 206L596 208L600 213L602 218L604 224L606 229L609 230L613 231L617 232L619 235L622 236L625 236L629 238L632 240L638 242L647 243L654 245L658 248L660 249L661 247L663 246L667 246L667 253L665 259L659 271L656 278L651 300L649 314L649 320L648 337L649 349L648 351L646 355L645 360L646 362L647 372L648 377L654 387L657 391L661 394L662 396L661 400L660 402L659 405L658 403L659 399L660 397L658 394L653 389L648 380L652 394L653 397L656 399L661 411L666 421L666 424L668 427L681 442L689 452L692 462L693 465L694 470L699 475L701 478L704 479L706 485L710 488L705 486L709 489L715 491L712 489L717 490L729 491L734 495L741 497L744 503L749 508L751 509L760 508L770 504L773 502L780 500L790 499L793 500L800 499L804 497L805 495L813 492L821 492L825 491L829 490L832 493L830 496L834 499L841 499L846 496L851 494L851 490L848 488L849 485L845 487L846 485L855 480L858 478L861 476L867 469L869 457L870 455L875 451L876 447L875 441L876 435L875 429L876 424L880 414L885 411L894 406L896 405L926 401L930 400L935 397L939 396L945 396L947 395L949 394L953 394L960 396L963 397L969 399L976 400L978 399L979 397L975 397L972 396L976 395L980 394L983 395L987 399L990 400L990 407L991 410L990 414L989 418L987 422L983 427L978 431L971 440L970 445L970 448L971 451L970 454L966 455L963 460L964 463L966 462L970 462L971 465L969 466L967 467L965 468L964 473L967 471L969 472L966 480L964 488L961 492L961 499L959 502L958 505L954 500L952 498L953 490L952 486L949 489L947 490L947 493L945 497L944 499L942 498L939 498L937 499L935 504L930 512L928 515L926 516L920 514L918 515L917 517L917 520L910 520L899 520L885 520L871 520L860 520L860 527L860 532L860 539L853 539L847 538L849 540L852 543L856 548L860 551L865 554L868 556L870 559L871 561L873 564L876 565L878 567L877 571L876 574L877 577L874 577L869 577L860 577L852 577L846 577L836 577L834 582L829 589L826 596L822 601L822 604L826 609L825 611L823 613L822 618L823 620L822 624L821 627L812 617L803 607L799 604L796 602L792 597L780 588L774 583L768 578L763 575L758 573L756 572L754 570L752 572L754 573L756 574L760 575L765 577L766 579L751 573L745 573L747 569L745 568L742 570L741 568L739 566L736 567L734 569L739 571L741 572L736 573L730 574L720 580L710 583L696 589L690 590L687 591L678 588L666 582L648 581L636 573L624 570L617 562L612 562L609 561L598 558L588 556L577 549L570 547L565 545L552 540L547 538L542 534L535 530L532 527L528 525L523 519L520 517L518 515L509 515L499 513L494 512L484 508L471 503L466 498L463 493L456 487L452 484L444 481L440 478L434 476L424 471L421 466L418 463L413 458L407 449L405 445L404 440L403 437L401 435L402 433L405 431L410 431L414 429L414 426L412 423L409 422L406 422L408 420L410 417L412 414L414 411L415 406L415 402L415 398L408 394L405 387L402 381L402 370L397 360L392 355L390 353L383 345L378 341L373 332L368 326L361 317L357 313L335 297L343 301L344 299L343 296L338 296L334 295L330 292L328 289L328 286L322 280L319 276L322 278L326 278L327 276L316 272L314 270L306 266L305 264L304 260L300 261L296 262L295 260L298 258L300 255L297 257L294 257L291 258L287 257L285 254L284 243L286 239L288 236L291 234L293 235L292 233L290 232L289 230L288 226L282 219L276 220L273 220L271 217L269 213L268 210L267 206L257 204L254 201L251 198L249 195L248 193L247 190L246 186L248 181L249 179L242 177L239 177L237 178L235 177L231 175L226 170L220 160L213 157L211 154L208 151L206 147L205 145L202 142L198 138L197 134L196 129L194 127L191 126L191 123L190 119L185 113L183 107L181 106L180 103L179 98L177 92L173 84L170 79L168 74L169 69L169 65L171 63L170 60L166 58L157 56L152 54L152 49L150 47L148 46L142 43L141 45L140 47L138 48L132 46L124 39L122 38L119 38L117 37L111 33L113 35L114 37L116 43L114 47L113 61L114 63L117 68L119 75L119 80L121 84L120 94L121 97L123 102L128 106L129 109L135 112L139 117L146 123L148 125L155 135L155 138L156 141L160 140L162 143L164 145L169 156L171 157L173 158L176 159L176 162L178 167L178 171L180 174L179 178L180 180L186 186L193 191L194 197L197 203L200 204L203 206L203 209L207 215L207 221L211 224L210 220L209 218L209 214L217 219L217 224L220 227L220 230L221 232L222 235L224 240L224 247L225 251L230 259L233 261L234 264L238 274L242 279L244 283L244 286L243 290L243 293L245 301L248 306L252 307L253 309L256 308L256 304L256 301L265 307L266 309L269 312L272 315L273 318L275 320L276 325L281 327L284 331L283 340L281 342L277 345L274 348L271 350L268 351L265 351L263 347L260 336L258 333L257 330L254 327L246 322L242 317L238 314L233 310L221 302L216 298L213 294L209 295L209 291L201 284L199 281L199 277L201 268L201 262L201 259L200 257L199 252L198 247L191 237L187 235L183 233L171 224L168 219L167 217L167 211L165 214L163 217L159 216L153 219L150 217L148 214L146 210L143 210L137 205L134 204L130 204L127 202L126 199L125 196L124 194L118 190L114 186L110 183L108 181L115 180L123 182L127 181L129 180L131 179L131 182L133 184L136 186L138 185L136 184L135 180L136 177L133 177L135 174L138 166L139 159L136 153L131 148L120 135L113 128L111 126L104 123L100 119L92 114L88 111L86 105L84 104L85 100L84 92L83 90L78 88L77 82L77 77L76 73L69 67L68 64L68 59L64 53L59 48L57 46L57 41L56 39L59 39L59 35L52 30L50 22L46 18L43 10ZM986 438L984 435L985 432L987 430L990 429L992 430L990 432L986 438ZM375 394L374 397L372 396L371 394L371 391L374 392L375 394ZM248 279L249 283L247 282L245 280L244 277L247 277L248 279ZM167 137L164 135L156 127L154 124L153 122L154 118L159 121L160 123L160 126L166 128L166 134L167 137ZM104 172L98 170L101 166L101 162L105 168L104 172ZM197 138L194 147L187 144L188 132L190 131L194 130L195 134L197 138Z"/>
+        <path class="map__route" id="route" d=""/>
+        <g id="map-pins"></g>
+        <g id="truck"><g id="plane" style="display:none"><g id="prot"><g transform="translate(-38,-17)">
+<path d="M34 16 L48 16 L40 36 L31 36Z" fill="#c8431a"/>
+<path d="M4 17 Q4 10 15 10 H60 Q74 10 76 17 Q74 24 60 24 H15 Q4 24 4 17Z" fill="#f6ecdc"/>
+<path d="M60 11 Q70 11 74 15 H62Z" fill="#22130c" opacity=".75"/>
+<path d="M4 17 L13 17 L9 2 L2 2Z" fill="#e2531f"/>
+<path d="M36 17 L46 17 L42 4 L35 4Z" fill="#e2531f"/>
+<g fill="#22130c" opacity=".55"><circle cx="24" cy="15" r="1.6"/><circle cx="31" cy="15" r="1.6"/><circle cx="38" cy="15" r="1.6"/><circle cx="45" cy="15" r="1.6"/><circle cx="52" cy="15" r="1.6"/></g>
+<rect x="2" y="17" width="8" height="2" fill="#f1d9b2"/>
+</g></g></g><g id="tflip"><g transform="translate(-34,-40)">
+<rect x="0" y="6" width="50" height="28" rx="4" fill="#e2531f"/>
+<path d="M50 14h10l8 10v10H50z" fill="#c8431a"/><path d="M53 17h6l5 7h-11z" fill="#f6ecdc" opacity=".85"/>
+<rect x="8" y="12" width="28" height="11" rx="1.5" fill="#22130c"/>
+<path d="M6 12h32l-3-6H9z" fill="#f1d9b2"/>
+<rect x="0" y="30" width="68" height="4" fill="#22130c" opacity=".35"/>
+<circle cx="14" cy="36" r="5.5" fill="#22130c"/><circle cx="14" cy="36" r="2" fill="#f1d9b2"/>
+<circle cx="56" cy="36" r="5.5" fill="#22130c"/><circle cx="56" cy="36" r="2" fill="#f1d9b2"/>
+</g></g></g></svg>
+    </div>
+  </section>
+
+  <!-- Etapas 4–6: menú, sobra, especiales, galería, cotiza -->
+
+</main>
+
+<!-- PIE -->
+<footer class="footer">
+  <div class="footer__big">Chino y<br>Amigos</div>
+  <div class="footer__cols">
+    <a href="#servicios"><span class="es">Servicios</span><span class="en">Services</span></a>
+    <a href="https://www.instagram.com/chino_y_amigos_21/" data-contact="instagram" target="_blank" rel="noopener">Instagram</a>
+    <a href="#nosotros"><span class="es">Nosotros</span><span class="en">About</span></a>
+    <a href="https://wa.me/5215500000000" data-contact="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="#menu"><span class="es">Especialidades</span><span class="en">Specialties</span></a>
+    <a href="mailto:hola@chinoyamigos.mx" data-contact="email"><span class="es">Correo</span><span class="en">Email</span></a>
+  </div>
+  <div class="footer__legal">
+    <span>© 2026 Chino y Amigos</span>
+    <span><span class="es">Catering para cine, series, televisión y publicidad · Todo México</span><span class="en">Catering for film, series, TV and commercials · All of Mexico</span></span>
+  </div>
+</footer>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
