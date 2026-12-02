@@ -6,6 +6,9 @@ import { initServicios } from './servicios.js';
 import { initCafe } from './cafe.js';
 import { initMapa } from './mapa.js';
 import { initEspecialidades } from './especialidades.js';
+import { initContador } from './contador.js';
+import { initGuion } from './guion.js';
+import { initGaleria } from './galeria.js';
 
 /* Rellena links y textos de contacto desde data.js */
 function initContact() {
@@ -34,5 +37,8 @@ initServicios();
 initCafe();
 initMapa();
 initEspecialidades();
+initContador();
+initGuion();
+initGaleria();
 initOffscreenPause();
 initI18n();

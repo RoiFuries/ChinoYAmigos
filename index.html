@@ -194,7 +194,77 @@
     </ol>
   </section>
 
-  <!-- Etapas 5–6: sobra, especiales, galería, cotiza -->
+  <!-- 7 · LO QUE SOBRA -->
+  <section class="panel sobra on-dark" id="sobra">
+    <div>
+      <h2><span class="es">Lo que sobra, no se tira. <span class="o">Se dona.</span></span><span class="en">Leftovers don’t get thrown out. <span class="o">They get donated.</span></span></h2>
+      <p class="sobra__lead"><span class="es">Cuidamos la comida y la locación tanto como a tu crew. Al terminar la jornada, nada termina en la basura que pueda servirle a alguien más.</span><span class="en">We take care of the food and the location as much as your crew. When the day wraps, nothing that could feed someone else ends up in the trash.</span></p>
+    </div>
+    <div class="sobra__col">
+      <div class="sobra__it"><span class="sobra__num" id="contador">+2,000</span><p><span class="es">comidas donadas en 2025</span><span class="en">meals donated in 2025</span></p></div>
+      <div class="sobra__it"><h3><span class="es">Donamos</span><span class="en">We donate</span></h3><p><span class="es">La comida que no se sirvió se entrega a un banco de alimentos y a una casa hogar.</span><span class="en">Food that wasn’t served goes to a food bank and a children’s home.</span></p></div>
+      <div class="sobra__it"><h3><span class="es">Separamos</span><span class="en">We sort</span></h3><p><span class="es">En el basecamp separamos los residuos en botes marcados, para dejar tu locación como la encontramos.</span><span class="en">At base camp we sort waste into labeled bins, so your location is left the way we found it.</span></p>
+        <div class="bins">
+          <span><i style="background:#2f5a1f"></i><span class="es">Orgánicos</span><span class="en">Organic</span></span>
+          <span><i style="background:#6b8fb3"></i><span class="es">Reciclables</span><span class="en">Recyclable</span></span>
+          <span><i style="background:#8a8178"></i><span class="es">No reciclables</span><span class="en">Landfill</span></span>
+        </div>
+      </div>
+      <p class="note"><span class="es">Datos de ejemplo: falta confirmar con el Chino la organización y la cifra de donaciones.</span><span class="en">Sample data: organization and donation figures to be confirmed.</span></p>
+    </div>
+  </section>
+
+  <!-- 8 · DÍAS ESPECIALES (hoja de guion) -->
+  <section class="panel guion on-dark" id="especiales">
+    <div>
+      <h2><span class="es">Escenas que el crew <span class="o">no olvida</span></span><span class="en">Scenes the crew <span class="o">won't forget</span></span></h2>
+      <p class="guion__lead"><span class="es">Además del servicio de todos los días, el Chino lleva lo especial cuando el rodaje lo pide.</span><span class="en">On top of the daily service, Chino brings something special when the shoot calls for it.</span></p>
+      <ul class="scenes" id="scenes"></ul>
+      <a class="btn btn--claro" href="#cotiza"><span class="es">Pídelo en tu cotización</span><span class="en">Add it to your quote</span></a>
+      <p class="note"><span class="es">Escenas de ejemplo: falta confirmar con el Chino cuáles ofrece y cómo se cotizan.</span><span class="en">Sample scenes, to be confirmed.</span></p>
+    </div>
+    <div class="page" aria-hidden="true">
+      <span class="page__pg" id="page-num">1.</span>
+      <p class="page__sh" data-line="0"></p>
+      <p class="page__ac" data-line="1"></p>
+      <p class="page__ch" data-line="2"></p>
+      <p class="page__pa" data-line="3"></p>
+      <p class="page__dl" data-line="4"></p>
+    </div>
+    <p class="sr-only" id="page-sr" aria-live="polite"></p>
+  </section>
+
+  <!-- 9 · GALERÍA (visor de cámara) -->
+  <section class="panel galeria" id="galeria" data-anim>
+    <div class="galeria__head">
+      <h2><span class="es">Detrás de cámaras</span><span class="en">Behind the scenes</span></h2>
+      <p><span class="es">Así se ve un día de rodaje desde nuestro lado del set.</span><span class="en">This is what a shoot day looks like from our side of the set.</span></p>
+    </div>
+    <div class="monitor">
+      <div class="visor" id="visor">
+        <span class="visor__pend" id="visor-pend"></span>
+        <span class="visor__c visor__c--tl"></span><span class="visor__c visor__c--tr"></span><span class="visor__c visor__c--bl"></span><span class="visor__c visor__c--br"></span>
+        <span class="visor__mid"></span>
+        <span class="visor__rec"><i></i>REC</span>
+        <span class="visor__tc" id="visor-tc">05:42:18:07</span>
+        <div class="visor__lbl" aria-live="polite"><b id="visor-title"></b><span id="visor-loc"></span></div>
+      </div>
+      <div class="tira">
+        <div class="tira__perf"></div>
+        <div class="tira__meta"><span>CHINO Y AMIGOS · <span class="es">ROLLO 01</span><span class="en">ROLL 01</span></span><span id="tira-count"></span></div>
+        <div class="tira__track" id="tira-track"></div>
+        <div class="tira__perf"></div>
+      </div>
+      <div class="gctrl">
+        <button type="button" id="g-prev" aria-label="Foto anterior">←</button>
+        <button type="button" id="g-next" aria-label="Siguiente foto">→</button>
+        <button type="button" id="g-play"><span class="es">Pausa</span><span class="en">Pause</span></button>
+      </div>
+    </div>
+    <p class="note"><span class="es">Fotos pendientes: aquí van las fotos reales del Chino en set.</span><span class="en">Photos pending: real set photos go here.</span></p>
+  </section>
+
+  <!-- Etapa 6: cotiza -->
 
 </main>
 

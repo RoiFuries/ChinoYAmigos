@@ -90,3 +90,39 @@ export const DISHES = [
     en: ['Grilled chicken salad', 'With corn, egg, tomato and avocado.'],
     chipsEs: ['Pollo', 'Ligero'], chipsEn: ['Chicken', 'Light'] },
 ];
+
+/* EJEMPLO: cifra de donaciones (INVENTADA: confirmar con el Chino o quitar) */
+export const DONADAS = 2000;
+
+/* EJEMPLO: escenas de días especiales (confirmar cuáles ofrece y cómo se cotizan).
+   es/en: [encabezado, acción, personaje, acotación, diálogo] */
+export const SCENES = [
+  { t: ['SAPO: asado al carbón', 'SAPO: charcoal cookout'],
+    es: ['EXT. LOCACIÓN — DÍA 6 (SÁBADO)', 'Mediodía. El olor a carbón llega antes que el llamado a comer. En la parrilla, cortes y chorizo para todo el crew.', 'PRODUCTORA', '(sonriendo)', 'Ya llegó el SAPO.'],
+    en: ['EXT. LOCATION — DAY 6 (SATURDAY)', 'Noon. The smell of charcoal arrives before the lunch call. On the grill, steaks and chorizo for the whole crew.', 'PRODUCER', '(smiling)', 'The SAPO is here.'] },
+  { t: ['Wrap: trompo de sirloin', 'Wrap: sirloin trompo'],
+    es: ['EXT. SET — DÍA 12 (ÚLTIMO DÍA)', 'Se cierra la última toma. Junto al set gira un trompo al pastor de sirloin. Nadie se quiere ir.', 'DIRECTORA', '(al megáfono)', 'Corte. Es wrap. Ahora sí, a comer.'],
+    en: ['EXT. SET — DAY 12 (LAST DAY)', 'The last take wraps. Next to the set, a sirloin al pastor trompo is turning. Nobody wants to leave.', 'DIRECTOR', '(on the megaphone)', 'Cut. That’s a wrap. Now we eat.'] },
+  { t: ['Noche larga: crepas', 'Long night: crêpes'],
+    es: ['INT. FORO — NOCHE', 'Hora catorce de rodaje. Al fondo del foro se enciende un carrito de crepas.', 'GAFFER', '(sin creerlo)', 'Esto no venía en el plan de rodaje.'],
+    en: ['INT. STAGE — NIGHT', 'Hour fourteen of the shoot. At the back of the stage, a crêpe cart lights up.', 'GAFFER', '(in disbelief)', 'This wasn’t on the schedule.'] },
+  { t: ['Media tarde: snacks', 'Afternoon: snack cart'],
+    es: ['EXT. LOCACIÓN — TARDE', 'Bajón de las cuatro. Llega el carrito de snacks: gomitas, papitas y dulces.', 'ASISTENTE DE PRODUCCIÓN', '(con la boca llena)', 'Salvaron la tarde.'],
+    en: ['EXT. LOCATION — AFTERNOON', 'The 4 p.m. slump. The snack cart rolls in: gummies, chips and candy.', 'PRODUCTION ASSISTANT', '(mouth full)', 'You just saved the afternoon.'] },
+  { t: ['Clientes: canapés', 'Clients: canapés'],
+    es: ['INT. VIDEO VILLAGE — DÍA 8', 'Llega la agencia. En su mesa esperan canapés y panadería especial.', 'CLIENTE', '(en voz baja)', '¿Quién organizó esto?'],
+    en: ['INT. VIDEO VILLAGE — DAY 8', 'The agency arrives. Canapés and special pastries are waiting at their table.', 'CLIENT', '(quietly)', 'Who set this up?'] },
+];
+
+/* PENDIENTE: fotos reales. Para meterlas, poner la ruta en img (ej. 'img/galeria/01.webp').
+   c: [color de fondo, tinta] mientras no hay foto. */
+export const SHOTS = [
+  { c: ['#c9a77a', '#22130c'], es: 'Food truck en el desierto', en: 'Food truck in the desert', l: 'SONORA', img: '' },
+  { c: ['#5f8a3c', '#f3efe2'], es: 'Crew en la fila del buffet', en: 'Crew in the buffet line', l: 'OAXACA', img: '' },
+  { c: ['#e2531f', '#fbf3e4'], es: 'Parrilla del SAPO', en: 'SAPO grill', l: 'CDMX', img: '' },
+  { c: ['#22130c', '#f6ecdc'], es: 'Montaje nocturno', en: 'Night setup', l: 'HIDALGO', img: '' },
+  { c: ['#7fa7b8', '#0f2430'], es: 'Comedor frente al mar', en: 'Dining by the sea', l: 'ACAPULCO', img: '' },
+  { c: ['#edb23b', '#22130c'], es: 'Barra de café con los vasos', en: 'Coffee bar and cups', l: 'GUADALAJARA', img: '' },
+  { c: ['#8a8178', '#fbf3e4'], es: 'El equipo del Chino', en: 'Chino’s team', l: 'TIJUANA', img: '' },
+  { c: ['#e9a89c', '#3a1410'], es: 'Trompo en el wrap', en: 'Trompo at the wrap', l: 'QUINTANA ROO', img: '' },
+];
